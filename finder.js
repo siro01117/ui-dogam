@@ -105,14 +105,14 @@ window.dogam.view=function(){
   document.body.classList.toggle("fnd",on);
   const fb=$("#fnBtn");if(fb)fb.setAttribute("aria-pressed",String(on));
   if(!on)return false;
-  S.only=false;S.mcat=null;
+  S.mcat=null;
   try{ioSec&&ioSec.disconnect()}catch(e){}
   try{hideTip()}catch(e){}
   $$(".grp button").forEach(b=>b.setAttribute("aria-pressed","false"));
   if(isM()){
     document.body.dataset.m="ask";
     if(S.q){S.q="";$("#q").value=""}
-    $("#mtab").innerHTML=Object.keys(MT).map(k=>`<button data-mtab="${k}" aria-pressed="${S.mtab===k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">${MT[k][1]}</svg>${MT[k][0]}${k==="fav"&&S.fav.length?`<i>${S.fav.length}</i>`:""}</button>`).join("");
+    $("#mtab").innerHTML=Object.keys(MT).map(k=>`<button data-mtab="${k}" aria-pressed="${S.mtab===k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">${MT[k][1]}</svg>${MT[k][0]}</button>`).join("");
   }else $("#aisle").innerHTML="";
   $("#meta").textContent="";$("#meta").hidden=true;
   $("#out").innerHTML=view(results());
@@ -121,9 +121,9 @@ window.dogam.view=function(){
 };
 
 // ── 들어가는 곳: 데스크톱은 머리의 '탐색' 단추, 모바일은 아래 탭 ──
-{const f=MT.find,v=MT.fav;delete MT.find;delete MT.fav;
+{const f=MT.find;delete MT.find;
  MT.ask=["탐색",'<path d="M9.2 9a2.9 2.9 0 1 1 4 2.7c-.8.4-1.2 1-1.2 1.9v.6"/><circle cx="12" cy="17.6" r=".6" fill="currentColor"/><circle cx="12" cy="12" r="9"/>'];
- MT.find=f;MT.fav=v;}
+ MT.find=f;}
 $(".search").insertAdjacentHTML("afterend",`<button class="chip" id="fnBtn" data-fnact="enter" aria-pressed="false">탐색</button>`);
 // 다른 보기(묶음 버튼 · 검색 · 트리)로 가면 탐색을 끈다. app.js 처리보다 먼저 돌도록 capture
 document.addEventListener("click",e=>{if(S.mtab==="ask"&&!isM()&&e.target.closest(".grp [data-g]"))S.mtab="cat"},true);
