@@ -5,7 +5,7 @@ const A=(c,inner,st="")=>`<g class="b2x15 b2a-${c}"${st?` style="${st}"`:""}>${i
 const css=s=>{B2CSS+=s+"\n"};
 const kf=(name,dur,frames,extra="")=>css(`.b2a-${name}{animation-name:b2a-${name};animation-duration:${dur}s;${extra}}@keyframes b2a-${name}{${frames}}`);
 css(`.b2x15{transform-box:fill-box;transform-origin:center;animation-duration:2.8s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.7,.3,1)}`);
-css(`@media (prefers-reduced-motion:reduce){.b2x15{animation:none}}`);
+css(``);
 const n2=K.n2, C=K.C, KEY="#F2F4F8", W="#FFFFFF";
 
 Object.assign(K.ICON,{

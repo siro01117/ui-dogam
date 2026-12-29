@@ -243,6 +243,6 @@ B2CSS+=`
 @keyframes b2a-tgk{0%,25%{transform:translateX(-14px)}40%,85%{transform:none}100%{transform:translateX(-14px)}}
 .b2a-tgt{animation-name:b2a-tgt}
 @keyframes b2a-tgt{0%,25%{fill:${OFF}}40%,85%{fill:var(--acc)}100%{fill:${OFF}}}
-@media (prefers-reduced-motion:reduce){.b2a-toast,.b2a-sdim,.b2a-sheet,.b2a-ddim,.b2a-drawer,.b2a-tgk,.b2a-tgt{animation:none}}
+
 `;
 })();

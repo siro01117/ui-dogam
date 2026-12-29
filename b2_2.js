@@ -284,6 +284,6 @@ B2CSS+=`
 @keyframes b2a-k2car{0%,22%{transform:none}30%,52%{transform:translateX(-120px)}60%,82%{transform:translateX(-240px)}90%,100%{transform:translateX(-360px)}}
 .b2a-k2dot{animation:b2a-k2dot 3.6s ${E} infinite}
 @keyframes b2a-k2dot{0%,22%{transform:none}30%,52%{transform:translateX(8px)}60%,82%{transform:translateX(16px)}90%,100%{transform:none}}
-@media (prefers-reduced-motion:reduce){.b2a-k2inf,.b2a-k2spin,.b2a-k2prog,.b2a-k2scrc,.b2a-k2scrb,.b2a-k2car,.b2a-k2dot{animation:none}}
+
 `;
 })();

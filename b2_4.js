@@ -293,5 +293,5 @@ TH2["출처 표시"]=K=>{const cite=(x,y,n)=>K.rect(x,y-6,10,10,{f:C.blueSoft,r:
   return K.card(12,8,136,54,12)+gbar(22,20,96)+cite(122,22,"1")+gbar(22,32,112)+gbar(22,44,58)+cite(84,46,"2")
   +[["news.kr",12,"#F2A93B"],["wiki.org",82,"#8A92A3"]].map(([s,x,f])=>K.card(x,68,66,22,11)+K.circ(x+12,79,4.5,{f})+K.txt(x+21,82,s,{size:7.5,fill:C.sub})).join("")};
 
-css(`@media (prefers-reduced-motion:reduce){[class^="b2a-"],[class*=" b2a-"]{animation:none!important}}`);
+css(``);
 }

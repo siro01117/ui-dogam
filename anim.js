@@ -195,6 +195,5 @@ ${AN_ST.map((l,i)=>`.an-st${i}{animation-name:an-st${i};animation-duration:3.2s;
 .an-stcur{animation-name:an-stcur;animation-duration:3.2s;animation-timing-function:linear}
 @keyframes an-stcur{0%{opacity:1;transform:none}${AN_ST.map((l,i)=>`${l.s}%{transform:translate(0px,${i*9}px)}${l.e}%{transform:translate(${l.w}px,${i*9}px)}`).join("")}86%{opacity:1;transform:translate(${AN_ST[3].w}px,27px)}96%{opacity:0}100%{opacity:0;transform:none}}
 
-@media (prefers-reduced-motion:reduce){[class^="an-"],[class*=" an-"]{animation:none!important}
-${AN_SC.r.map((_,i)=>".an-scr"+i).concat(AN_CU.v.slice(0,-1).map((_,i)=>".an-cu"+i)).join(",")}{opacity:0}}
 `;
+// 움직임 줄이기(prefers-reduced-motion) 설정이어도 끄지 않는다 — 그림은 마우스를 올리거나 열었을 때만 움직이고, 움직임을 보여 주는 것이 이 도감의 목적이다(11/25 학교 PC 에서 안 움직임)
